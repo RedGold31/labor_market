@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+
+.idea/
+External Libraries/
+Scratches and Consoles/
+
+__pycache__/
+*.py[cod]
+
+*.log
+
+.env
+.env.local
